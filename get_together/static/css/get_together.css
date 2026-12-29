@@ -204,3 +204,32 @@ main.container {
     border: #efefef 1px solid;
     padding: 10px;
 }
+
+.gt-login-container {
+    width: 400px;
+    max-width: 100%;
+}
+
+@media (max-width: 420px) {
+    .gt-login-container {
+        width: 100%;
+    }
+
+    .gt-login-form table,
+    .gt-login-form tbody,
+    .gt-login-form tr,
+    .gt-login-form th,
+    .gt-login-form td {
+        display: block;
+        width: 100%;
+    }
+
+    .gt-login-form th {
+        padding-bottom: 0;
+        text-align: left;
+    }
+
+    .gt-login-form td {
+        padding-top: 0;
+    }
+}

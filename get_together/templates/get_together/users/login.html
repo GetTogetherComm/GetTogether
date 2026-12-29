@@ -8,7 +8,7 @@
 {% block content %}
 <center>
 <h3>{% trans "Login to your account" %}</h3>
-<div class="container container-secondary box-shadow mt-4 mb-4 pt-4 pb-4" style="width: 400px">
+<div class="container container-secondary box-shadow mt-4 mb-4 pt-4 pb-4 gt-login-container">
     <div >
         <div >
         <center>
@@ -29,7 +29,7 @@
             </ul>
             <div class="tab-content" id="localFormContent">
               <div class="tab-pane fade {% if action != 'signup' %}show active{% endif %}" id="login" role="tabpanel" aria-labelledby="login-tab">
-                <form action="#" method="POST">
+                <form action="#" method="POST" class="gt-login-form">
                     {% csrf_token %}
                     <table>
                     {{ login_form }}
@@ -40,7 +40,7 @@
                 <a href="{% url 'password_reset' %}">{% trans "Forgot my password" %}</a>
               </div>
               <div class="tab-pane fade {% if action == 'signup' %}show active{% endif %}" id="signup" role="tabpanel" aria-labelledby="signup-tab">
-                <form action="#" method="POST">
+                <form action="#" method="POST" class="gt-login-form">
                     {% csrf_token %}
                     <table class="table">
                     {{ signup_form }}
